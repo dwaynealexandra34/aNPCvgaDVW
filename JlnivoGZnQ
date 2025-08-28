@@ -1,0 +1,27 @@
+```python
+import random
+
+dice_roll = random.randint(1, 6)
+print("You rolled a", dice_roll)
+
+user_input = input("Enter a number: ")
+user_number = int(user_input)
+
+if user_number % 2 == 0:
+    print("Even number entered")
+else:
+    print("Odd number entered")
+
+for i in range(5):
+    print("I love coding!")
+
+numbers = [1, 2, 3, 4, 5]
+numbers_squared = [num ** 2 for num in numbers]
+print(numbers_squared)
+
+def add_numbers(a, b):
+    return a + b
+
+result = add_numbers(5, 10)
+print("The sum is:", result)
+```  
